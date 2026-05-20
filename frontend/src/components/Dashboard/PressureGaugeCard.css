@@ -1,0 +1,88 @@
+.pressure-gauge-card {
+    background: #FFFFFF;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1.5px solid #E2DDD5;
+    transition: transform 0.3s ease;
+}
+
+.pressure-gauge-card:hover {
+    transform: translateY(-5px);
+}
+
+.pressure-gauge-card.critical {
+    background: #FFFFFF;
+    border-color: #C0390E;
+}
+
+.pressure-gauge-card.warning {
+    background: #FFFFFF;
+    border-color: #BA7517;
+}
+
+.gauge-header {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.sku-code {
+    display: block;
+    font-size: 0.75rem;
+    color: #555;
+    margin-bottom: 4px;
+}
+
+.item-name {
+    display: block;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1C1C1A;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.gauge-container {
+    width: 100%;
+    max-width: 180px;
+    margin: 0 auto;
+}
+
+.gauge-svg {
+    width: 100%;
+    height: auto;
+}
+
+.gauge-stats {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1.5px solid #E2DDD5;
+}
+
+.stat-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.stat-label {
+    font-size: 0.75rem;
+    color: #555;
+}
+
+.stat-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1C1C1A;
+}
+
+.pressure-gauge-card.critical .stat-value {
+    color: #C0390E;
+}

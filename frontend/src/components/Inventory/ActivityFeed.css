@@ -1,0 +1,283 @@
+/* ──────────────────────────────────────────────
+   Live Activity Feed  (Concept 2 — Stock Movements)
+   ────────────────────────────────────────────── */
+
+.activity-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    padding: 8px 0;
+}
+
+.activity-event {
+    display: grid;
+    grid-template-columns: 48px 1fr;
+    gap: 16px;
+    align-items: flex-start;
+    position: relative;
+}
+
+/* ── Timeline column ── */
+.activity-timeline {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 4px;
+}
+
+.activity-dot {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+    z-index: 1;
+    transition: transform 0.2s ease;
+}
+
+.activity-event:hover .activity-dot {
+    transform: scale(1.15);
+}
+
+.activity-line {
+    flex: 1;
+    width: 2px;
+    background: linear-gradient(180deg, #d1d5db, transparent);
+    margin-top: 6px;
+    min-height: 24px;
+}
+
+/* ── Event card ── */
+.activity-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 16px;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.activity-card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    transform: translateX(4px);
+}
+
+/* Top row: badge + product / timestamp */
+.activity-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.activity-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.activity-badge {
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.activity-product {
+    font-weight: 600;
+    color: #1f2937;
+    font-size: 0.95rem;
+}
+
+.activity-timestamp {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.act-date {
+    font-size: 0.8rem;
+    color: #374151;
+    font-weight: 500;
+}
+
+.act-time {
+    font-size: 0.75rem;
+    color: #9ca3af;
+}
+
+/* ── Stats row ── */
+.activity-numbers {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.act-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.act-label {
+    font-size: 0.7rem;
+    color: #9ca3af;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.act-value {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.act-value.ref {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #4b5563;
+}
+
+/* ── Runway bar ── */
+.runway-container {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.runway-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.runway-track {
+    height: 6px;
+    background: rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.runway-bar {
+    height: 100%;
+    border-radius: 10px;
+    transition: width 0.6s ease;
+}
+
+.runway-bar.safe {
+    background: linear-gradient(90deg, #10b981, #34d399);
+}
+
+.runway-bar.warning {
+    background: linear-gradient(90deg, #f59e0b, #fbbf24);
+}
+
+.runway-bar.critical {
+    background: linear-gradient(90deg, #ef4444, #f87171);
+    animation: pulse-red 1.6s ease-in-out infinite;
+}
+
+@keyframes pulse-red {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.6;
+    }
+}
+
+.activity-notes {
+    margin: 8px 0 0;
+    font-size: 0.82rem;
+    color: #6b7280;
+    font-style: italic;
+}
+
+/* ──────────────────────────────────────────────
+   Stock River (Concept 5 — Inventory List table)
+   ────────────────────────────────────────────── */
+
+.stock-river-container {
+    position: relative;
+    height: 28px;
+    background: #f1f5f9;
+    border-radius: 8px;
+    overflow: visible;
+    min-width: 180px;
+    display: flex;
+    align-items: center;
+}
+
+.stock-river-bar {
+    height: 100%;
+    border-radius: 8px;
+    transition: width 0.5s ease;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.stock-river-bar.in-stock {
+    background: linear-gradient(90deg, #3b82f6, #60a5fa);
+}
+
+.stock-river-bar.low-stock {
+    background: linear-gradient(90deg, #f59e0b, #fbbf24);
+    animation: river-pulse 2s ease-in-out infinite;
+}
+
+.stock-river-bar.out-of-stock {
+    background: linear-gradient(90deg, #ef4444, #f87171);
+    animation: river-pulse 1s ease-in-out infinite;
+}
+
+@keyframes river-pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.65;
+    }
+}
+
+/* Dotted reorder threshold line */
+.stock-river-threshold {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: repeating-linear-gradient(to bottom,
+            #ef4444 0px,
+            #ef4444 4px,
+            transparent 4px,
+            transparent 8px);
+    z-index: 2;
+}
+
+.stock-river-label {
+    position: relative;
+    z-index: 3;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #374151;
+    padding: 0 8px;
+    white-space: nowrap;
+}

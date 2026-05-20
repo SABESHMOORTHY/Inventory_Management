@@ -1,0 +1,337 @@
+.product-list-wrapper {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    position: relative;
+    z-index: 1;
+    box-sizing: border-box;
+}
+
+/*  Additional translucent empty navbar */
+/* Corrected Empty Navbar with Glass Effect */
+.empty-navbar {
+    position: sticky;
+    /* stays at top while scrolling */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    /*added for alignment */
+    justify-content: space-between;
+    /* added for spacing */
+    align-items: center;
+    /* added for vertical centering */
+    padding: 0 30px;
+    /* added padding */
+
+    /*  Glass effect merged from .navbar */
+    background: rgba(255, 255, 255, 0.08);
+    /* translucent */
+    backdrop-filter: blur(14px);
+    /* strong blur */
+    -webkit-backdrop-filter: blur(14px);
+    /* Safari support */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    /* soft shadow */
+    z-index: 1000;
+}
+
+/* Navbar Links (if needed in empty-navbar) */
+.empty-navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+/* Navbar Title */
+.empty-navbar h1 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+    margin: 20px 0;
+}
+
+th {
+    background-color: #D89050;
+    background: #c8762D;
+    padding: 16px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #374151;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-align: left;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+th:first-child {
+    border-top-left-radius: 12px;
+}
+
+th:last-child {
+    border-top-right-radius: 12px;
+}
+
+td {
+    background-color: #D89050;
+
+    padding: 16px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 0.95rem;
+    color: #111827;
+    vertical-align: middle;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+tbody tr {
+    transition: all 0.3s ease;
+}
+
+/* Row Hover */
+tbody tr:hover td {
+    background: #f3f4f6;
+    transition: background-color 0.2s ease;
+}
+
+/* Quantity Input */
+td input[type="number"] {
+    width: 80px;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    text-align: center;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+    background-color: #f9fafb;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+td input[type="number"]:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+    background-color: #fff;
+}
+
+/* Action Button */
+td button {
+    background: #4f46e5;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin: 0 5px;
+    min-width: 90px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+td button:hover {
+    background: #3730a3;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+td button:active {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+td button:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Delete Button Variant */
+td button.btn-delete {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);
+}
+
+td button.btn-delete:hover {
+    background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+    box-shadow: 0 8px 25px rgba(239, 68, 68, 0.4);
+}
+
+.search-filter-bar input:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+    background-color: #fff;
+}
+
+.search-filter-bar select {
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    font-size: 15px;
+    min-width: 150px;
+    background-color: #f9fafb;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+}
+
+.search-filter-bar select:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+    background-color: #fff;
+}
+
+/* Pagination */
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.pagination button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #e5e7eb;
+    cursor: pointer;
+    font-weight: 500;
+    min-width: 40px;
+    transition: all 0.2s ease;
+}
+
+.pagination button:hover {
+    background: #d1d5db;
+    transform: translateY(-2px);
+}
+
+.pagination button.active {
+    background: #4f46e5;
+    color: white;
+    box-shadow: 0 2px 4px rgba(79, 70, 229, 0.3);
+}
+
+.empty-navbar {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    z-index: 1000;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 992px) {
+    .product-list-wrapper {
+        max-width: 95%;
+        padding: 25px;
+    }
+
+    th,
+    td {
+        padding: 14px 12px;
+    }
+
+    .search-filter-bar input,
+    .search-filter-bar select {
+        padding: 12px 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .product-list-wrapper {
+        padding: 20px;
+        margin: 30px auto;
+    }
+
+    .search-filter-bar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .search-filter-bar input,
+    .search-filter-bar select {
+        width: 100%;
+        min-width: 100%;
+    }
+
+    td button {
+        padding: 8px 12px;
+        font-size: 0.85rem;
+        min-width: 80px;
+        margin: 3px;
+    }
+
+    td input[type="number"] {
+        width: 70px;
+        padding: 8px 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    .product-list-wrapper {
+        padding: 15px;
+        margin: 20px auto;
+        border-radius: 12px;
+    }
+
+    th {
+        font-size: 0.85rem;
+        padding: 12px 8px;
+    }
+
+    td {
+        font-size: 0.85rem;
+        padding: 12px 8px;
+    }
+
+    .pagination button {
+        padding: 8px 12px;
+        min-width: 35px;
+        font-size: 0.85rem;
+    }
+
+    .empty-navbar {
+        padding: 0 15px;
+        height: 50px;
+    }
+}

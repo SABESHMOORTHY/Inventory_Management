@@ -1,0 +1,244 @@
+.product-association-modal {
+    max-width: 650px;
+    max-height: 80vh;
+    overflow-y: auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.product-association-modal h3 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.product-selection-container {
+    margin: 20px 0;
+}
+
+.product-selection-container p {
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #555;
+}
+
+.loading-products {
+    text-align: center;
+    padding: 30px;
+    color: #666;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 150px;
+}
+
+.product-list {
+    margin-top: 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    max-height: 300px;
+    overflow-y: auto;
+    padding: 10px;
+}
+
+.product-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e5e7eb;
+    transition: all 0.2s ease;
+}
+
+.product-item:last-child {
+    border-bottom: none;
+}
+
+.product-item:hover {
+    background-color: #f9fafb;
+    transform: translateX(5px);
+}
+
+.product-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.product-checkbox input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #4f46e5;
+    transition: all 0.2s ease;
+}
+
+.product-checkbox input[type="checkbox"]:hover {
+    transform: scale(1.1);
+}
+
+.product-checkbox label {
+    font-size: 1rem;
+    color: #333;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.product-checkbox label:hover {
+    color: #4f46e5;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.action-buttons button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    min-width: 100px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.action-buttons button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.action-buttons button.cancel {
+    background-color: #f3f4f6;
+    color: #4b5563;
+    border: 1px solid #e5e7eb;
+}
+
+.action-buttons button.cancel:hover {
+    background-color: #e5e7eb;
+}
+
+.action-buttons button.save {
+    background-color: #4f46e5;
+    color: white;
+}
+
+.action-buttons button.save:hover {
+    background-color: #4338ca;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 992px) {
+    .product-association-modal {
+        max-width: 90%;
+        padding: 25px;
+    }
+
+    .product-association-modal h3 {
+        font-size: 22px;
+    }
+
+    .action-buttons button {
+        padding: 10px 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .product-association-modal {
+        max-width: 95%;
+        padding: 20px;
+    }
+
+    .product-item {
+        padding: 14px 16px;
+    }
+
+    .product-checkbox input[type="checkbox"] {
+        width: 18px;
+        height: 18px;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .action-buttons button {
+        width: 100%;
+        padding: 12px;
+    }
+}
+
+@media (max-width: 576px) {
+    .product-association-modal {
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    .product-association-modal h3 {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .product-item {
+        padding: 12px;
+    }
+
+    .product-checkbox {
+        gap: 8px;
+    }
+
+    .product-checkbox label {
+        font-size: 0.9rem;
+    }
+}
+
+.product-name {
+    font-weight: 500;
+    margin-right: 10px;
+}
+
+.product-description {
+    color: #666;
+    font-size: 0.9em;
+    flex: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.selected-count {
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #666;
+    text-align: right;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .product-association-modal {
+        width: 90%;
+        max-width: none;
+    }
+
+    .product-checkbox {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .product-name {
+        margin-bottom: 5px;
+    }
+}

@@ -1,0 +1,444 @@
+.dashboard-container {
+padding: 30px;
+background: #F7F6F2;
+min-height: 100vh;
+}
+
+.dashboard-header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-bottom: 30px;
+background: #FFFFFF;
+padding: 20px;
+border-radius: 10px;
+border: 1.5px solid #E2DDD5;
+}
+
+.dashboard-header h2 {
+margin: 0;
+color: #1C1C1A;
+font-size: 28px;
+font-weight: 700;
+}
+
+.dashboard-controls {
+display: flex;
+gap: 15px;
+align-items: center;
+}
+
+.time-range-select {
+padding: 8px 12px;
+border: 1.5px solid #E2DDD5;
+border-radius: 6px;
+font-size: 14px;
+color: #1C1C1A;
+}
+
+.btn-refresh {
+background-color: #1C5C4F;
+color: #fff;
+border: none;
+padding: 8px 16px;
+border-radius: 6px;
+cursor: pointer;
+font-size: 14px;
+transition: background-color 0.2s;
+font-weight: 600;
+}
+
+.btn-refresh:hover {
+background-color: #174D43;
+}
+
+/* Metrics Grid */
+.metrics-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 20px;
+margin-bottom: 30px;
+}
+
+.metric-card {
+background: #FFFFFF;
+padding: 25px;
+border-radius: 10px;
+border: 1.5px solid #E2DDD5;
+display: flex;
+align-items: center;
+gap: 20px;
+transition: transform 0.2s;
+}
+
+.metric-card.alert {
+border-left: 4px solid #C0390E;
+}
+
+.metric-icon {
+font-size: 40px;
+opacity: 0.8;
+}
+
+.metric-content h3 {
+margin: 0 0 10px 0;
+color: #1C1C1A;
+font-size: 14px;
+font-weight: 600;
+letter-spacing: 0;
+}
+
+.metric-value {
+font-size: 32px;
+font-weight: 700;
+color: #1C1C1A;
+margin: 0;
+}
+
+/* Charts Grid */
+.charts-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+gap: 20px;
+margin-bottom: 30px;
+}
+
+.chart-container {
+background: #FFFFFF;
+padding: 25px;
+border-radius: 10px;
+border: 1.5px solid #E2DDD5;
+}
+
+.chart-container h3 {
+margin: 0 0 20px 0;
+color: #1C1C1A;
+font-size: 18px;
+font-weight: 600;
+}
+
+/* Simple Bar Chart */
+.simple-bar-chart {
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+
+.bar-item {
+display: flex;
+align-items: center;
+gap: 15px;
+}
+
+.bar-label {
+min-width: 100px;
+font-size: 14px;
+color: #1C1C1A;
+font-weight: 600;
+}
+
+.bar-container {
+flex: 1;
+position: relative;
+height: 30px;
+background: #F0EEE8;
+border-radius: 5px;
+overflow: hidden;
+display: flex;
+align-items: center;
+}
+
+.bar-fill {
+height: 100%;
+background: #1C5C4F;
+border-radius: 5px;
+transition: width 0.3s ease;
+}
+
+.bar-value {
+position: absolute;
+right: 10px;
+font-size: 12px;
+font-weight: 600;
+color: #1C1C1A;
+}
+
+/* Warehouse Statistics */
+.warehouse-stats {
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+
+.warehouse-stat-item {
+padding: 15px;
+background: #FFFFFF;
+border-radius: 10px;
+border: 1.5px solid #E2DDD5;
+border-left: 4px solid #1C5C4F;
+}
+
+.warehouse-name {
+font-weight: 600;
+color: #1C1C1A;
+margin-bottom: 8px;
+}
+
+.warehouse-details {
+display: flex;
+gap: 15px;
+font-size: 14px;
+color: #1C1C1A;
+}
+
+.warehouse-details span {
+background: #F0EEE8;
+padding: 4px 8px;
+border-radius: 5px;
+font-size: 12px;
+}
+
+/* Alerts Section */
+.alerts-section {
+background: #FFFFFF;
+padding: 25px;
+border-radius: 10px;
+border: 1.5px solid #E2DDD5;
+margin-bottom: 30px;
+}
+
+.alerts-section h3 {
+margin: 0 0 20px 0;
+color: #C0390E;
+font-size: 18px;
+font-weight: 600;
+}
+
+.alerts-table {
+overflow-x: auto;
+}
+
+.alerts-table table {
+width: 100%;
+border-collapse: collapse;
+}
+
+.alerts-table th,
+.alerts-table td {
+padding: 12px;
+text-align: left;
+border-bottom: 1.5px solid #E2DDD5;
+}
+
+.alerts-table th {
+background: #FFFFFF;
+font-weight: 600;
+color: #1C1C1A;
+}
+
+.status-badge {
+padding: 4px 12px;
+border-radius: 5px;
+font-size: 12px;
+font-weight: 600;
+}
+
+.status-badge.low-stock {
+background: #FFF3E0;
+color: #854F0B;
+}
+
+/* Export Section */
+.export-section {
+background: #FFFFFF;
+padding: 25px;
+border-radius: 10px;
+border: 1.5px solid #E2DDD5;
+}
+
+.export-section h3 {
+margin: 0 0 20px 0;
+color: #1C1C1A;
+font-size: 18px;
+font-weight: 600;
+}
+
+.export-buttons {
+display: flex;
+gap: 15px;
+flex-wrap: wrap;
+}
+
+.btn-export {
+background-color: #1C5C4F;
+color: #fff;
+border: none;
+padding: 10px 20px;
+border-radius: 6px;
+cursor: pointer;
+font-size: 14px;
+transition: background-color 0.2s;
+font-weight: 600;
+}
+
+.btn-export:hover {
+background-color: #174D43;
+}
+
+.btn-export.primary {
+background-color: #1C5C4F;
+}
+
+.btn-export.primary:hover {
+background-color: #174D43;
+}
+
+/* Access Denied */
+.access-denied {
+text-align: center;
+padding: 60px 20px;
+background: #FFFFFF;
+border-radius: 10px;
+border: 1.5px solid #E2DDD5;
+}
+
+.access-denied h2 {
+color: #C0390E;
+margin-bottom: 15px;
+font-weight: 700;
+}
+
+.access-denied p {
+color: #1C1C1A;
+font-size: 16px;
+font-weight: 400;
+}
+
+/* Loading */
+.loading {
+display: flex;
+justify-content: center;
+align-items: center;
+height: 200px;
+font-size: 18px;
+color: #1C1C1A;
+font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+.dashboard-container {
+padding: 15px;
+}
+
+.dashboard-header {
+flex-direction: column;
+gap: 15px;
+align-items: flex-start;
+}
+
+.dashboard-controls {
+width: 100%;
+justify-content: space-between;
+}
+
+.metrics-grid {
+grid-template-columns: 1fr;
+}
+
+.charts-grid {
+grid-template-columns: 1fr;
+}
+
+.export-buttons {
+flex-direction: column;
+}
+
+.warehouse-details {
+flex-direction: column;
+gap: 8px;
+}
+}
+
+/* Pressure Gauge Grid */
+.pressure-gauges-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 15px;
+}
+
+/* Warehouse Utilization Grid (Concept 1) */
+.warehouse-utilization-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.warehouse-bay {
+    background: #FFFFFF;
+    border-radius: 10px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    border: 1.5px solid #E2DDD5;
+}
+
+.warehouse-bay.warning {
+    border-color: #BA7517;
+}
+
+.warehouse-bay.critical {
+    border-color: #C0390E;
+}
+
+.bay-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.bay-name {
+    font-weight: 600;
+    color: #1C1C1A;
+    font-size: 0.95rem;
+}
+
+.bay-pct {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #1C1C1A;
+}
+
+.warehouse-bay.warning .bay-pct { color: #BA7517; }
+.warehouse-bay.critical .bay-pct { color: #C0390E; }
+
+.bay-visual {
+    height: 120px;
+    background: #F0EEE8;
+    border-radius: 5px;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.bay-fill {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #1C1C1A;
+    transition: height 0.4s ease;
+}
+
+.warehouse-bay.healthy .bay-fill { background: #1C5C4F; }
+.warehouse-bay.warning .bay-fill { background: #BA7517; }
+.warehouse-bay.critical .bay-fill { background: #C0390E; }
+
+.bay-stats {
+    font-size: 0.8rem;
+    color: #1C1C1A;
+    text-align: center;
+    font-weight: 400;
+}
